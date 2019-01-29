@@ -5,3 +5,4 @@ Welcome to the Workshop wiki!
 
 * [[Parts]]
 * [[Resources]]
+* [[Recipies]]
