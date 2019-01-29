@@ -1,5 +1,5 @@
 * ModuleScienceExperiment
-** MaterialKits = 1
+* * MaterialKits = 1
 		RareMetals = 1
 		ExoticMinerals = 1
 
