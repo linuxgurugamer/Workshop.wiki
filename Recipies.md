@@ -1,3 +1,5 @@
+Recipies describe what is needed to build various modules which appear in parts
+
 * ModuleScienceExperiment
 * * MaterialKits = 1
 * * RareMetals = 1
