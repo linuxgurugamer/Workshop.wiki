@@ -7,12 +7,15 @@
 ### OSE_Workshop - 3D Printing Lab
 * No longer are you limited to construction facilities only on Kerbin! With the OSE 3D Printing Lab, you can construct a limited number of parts during your mission. More complex parts like engines, command modules or science experiments might require more than one resource.
 * Crew required: 2/2
+* TechRequired = advExploration
 ### OSE_WorkshopAiCore - Workshop AI Core
 * No longer are you limited to construction facilities only on Kerbin! With the OSE 3D Printing Lab, you can construct a limited number of parts during your mission. More complex parts like engines, command modules or science experiments might require more than one resource. This advanced printing lab doesn't require crew to operate but it requires more power than the crewed version.
 * Crew required: 0/2 (can hold up to 2)
+* TechRequired = fieldScience
 ### OSE_WorkshopChemical - Workshop Chemical
 * No longer are you limited to construction facilities only on Kerbin! With the OSE 3D Printing Lab, you can construct a limited number of parts during your mission. More complex parts like engines, command modules or science experiments might require more than one resource.
 * Crew required: 2/2
+* TechRequired = advExploration
 
 ## Stock Parts modified
 ### Large_Crewed_Lab
