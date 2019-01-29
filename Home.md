@@ -1,5 +1,5 @@
 Welcome to the Workshop wiki!
 
-[[Required Mods]]
-[[Recomended Mods]]
+* [[Required Mods]]
+* [[Recomended Mods]]
 
