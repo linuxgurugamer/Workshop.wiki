@@ -6,4 +6,4 @@ Welcome to the Workshop wiki!
 * [[Parts]]
 * [[ Parts in Development]]
 * [[Resources]]
-* [[Recipies]]
+* [[Recipes]]
