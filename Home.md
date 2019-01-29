@@ -4,3 +4,4 @@ Welcome to the Workshop wiki!
 * [[Recomended Mods]]
 
 * [[Parts]]
+* [[Resources]]
