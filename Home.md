@@ -4,5 +4,6 @@ Welcome to the Workshop wiki!
 * [[Recomended Mods]]
 
 * [[Parts]]
+* [[ Parts in Development]]
 * [[Resources]]
 * [[Recipies]]
