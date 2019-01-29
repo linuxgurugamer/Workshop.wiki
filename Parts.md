@@ -12,15 +12,23 @@
 * No longer are you limited to construction facilities only on Kerbin! With the OSE 3D Printing Lab, you can construct a limited number of parts during your mission. More complex parts like engines, command modules or science experiments might require more than one resource.
 
 ## Stock Parts modified
-### mk1pod
-#### OseModuleZeroGravityResourceConverter
-##### Consumes
-* Ore
-* ElectricCharge
-##### Produces
-* MaterialKits
-##### Tanks
-* Ore
-* MaterialKits
+### Large_Crewed_Lab
+#### New Modules
+* OseModuleCategoryAddon - Science
+* OseModuleCategoryAddon - Electrical
+* OseModuleCategoryAddon - Communication
 ### Minidrill
-
+#### New Modules
+* ModuleResourceHarvester - Dirt
+* ModuleResourceHarvester - ExoticMinerals
+* ModuleResourceHarvester - RareMetals
+### RadialDrill
+#### New Modules
+* ModuleResourceHarvester - Dirt
+* ModuleResourceHarvester - ExoticMinerals
+* ModuleResourceHarvester - RareMetals
+### OrbitalScanner
+#### New Modules
+* ModuleResourceScanner - Dirt
+* ModuleResourceScanner - ExoticMinerals
+* ModuleResourceScanner - RareMetals
